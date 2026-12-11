@@ -1,0 +1,14 @@
+{
+  "name": "ai-writing-signs",
+  "description": "A Claude skill for spotting and removing the signs of AI-generated writing.",
+  "owner": {
+    "name": "skykullai"
+  },
+  "plugins": [
+    {
+      "name": "ai-writing-signs",
+      "source": "./plugins/ai-writing-signs",
+      "description": "Spot and remove the signs of AI-generated writing, based on Wikipedia's \"Signs of AI writing\" guide."
+    }
+  ]
+}
