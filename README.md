@@ -4,7 +4,7 @@ A Claude skill for spotting and removing the signs of AI-generated writing.
 It is based on Wikipedia's field guide,
 [Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing).
 
-It works three ways:
+It works four ways:
 
 - **Check text.** Paste an essay, article, post or email and ask whether it
   reads as AI-written. Claude lists each sign it finds, quotes it, rates how
@@ -15,6 +15,11 @@ It works three ways:
 - **Write site and app copy.** When Claude writes headings, buttons, feature
   lists or error messages in code, it avoids the usual AI tells (slogans,
   emoji feature grids, made-up social proof).
+- **Design sites and apps.** When Claude builds or restyles a page, it checks
+  the design against 20 visual signs of AI-made sites (cream backgrounds,
+  sparkle icons, three icon cards in a row and so on) and picks button
+  behaviours that fit the action, such as a spinner that turns into a check
+  only after the server confirms.
 
 The full list of about 90 patterns, with examples, strength ratings and the
 years each one was most common, is in
@@ -63,3 +68,8 @@ The pattern list is adapted and paraphrased from
 by Wikipedia contributors, read on 11 December 2026. Wikipedia text is
 licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/),
 so this repository is shared under the same licence. See [LICENSE](LICENSE).
+
+The design notes in
+[`design.md`](plugins/ai-writing-signs/skills/ai-writing-signs/references/design.md)
+are based on short videos by jeremiava (20 signs of AI-made design) and
+li.on.ai (11 app buttons that feel well made).

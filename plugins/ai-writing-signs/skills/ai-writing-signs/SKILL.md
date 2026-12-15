@@ -1,6 +1,6 @@
 ---
 name: ai-writing-signs
-description: Spot and remove the tell-tale signs of AI-generated writing, based on Wikipedia's "Signs of AI writing" field guide. Use it in two directions. DETECT - when someone asks whether text "sounds like AI", "looks ChatGPT-written", was generated, needs an AI-writing check, or wants a draft reviewed for robotic/LLM phrasing (essays, articles, Wikipedia drafts, cover letters, LinkedIn posts, emails, reviews, comments, commit messages). HUMANIZE/AVOID - when asked to rewrite text so it doesn't read as AI, "de-AI" or humanize a draft, remove AI-isms, or write something that must sound natural and human. Use it even when the user only says "make this sound less robotic" or "does this read like a bot wrote it". ALSO use it whenever you build or edit a website, web app, landing page or any UI and write user-facing text (headings, hero copy, buttons, feature lists, empty states, emails, README/marketing text), so the product doesn't read as AI-generated.
+description: Spot and remove the tell-tale signs of AI-generated writing, based on Wikipedia's "Signs of AI writing" field guide. Use it in two directions. DETECT - when someone asks whether text "sounds like AI", "looks ChatGPT-written", was generated, needs an AI-writing check, or wants a draft reviewed for robotic/LLM phrasing (essays, articles, Wikipedia drafts, cover letters, LinkedIn posts, emails, reviews, comments, commit messages). HUMANIZE/AVOID - when asked to rewrite text so it doesn't read as AI, "de-AI" or humanize a draft, remove AI-isms, or write something that must sound natural and human. Use it even when the user only says "make this sound less robotic" or "does this read like a bot wrote it". ALSO use it whenever you build or edit a website, web app, landing page or any UI and write user-facing text (headings, hero copy, buttons, feature lists, empty states, emails, README/marketing text), so the product doesn't read as AI-generated. ALSO use it for the visual design of websites and apps (layout, type, colour, buttons, animation), so they don't look AI-made and their buttons feel well made.
 ---
 
 # AI writing signs
@@ -142,6 +142,28 @@ as these (this part is our own extension, not from the Wikipedia page):
 
 Don't rewrite existing copy the user didn't ask you to touch; mention it
 instead if it's full of AI tells.
+
+## Mode 4: Visual design of websites and apps
+
+Use when building or restyling a page, screen or component: layout, type,
+colour, icons, animation and buttons. Read `references/design.md` first. It
+holds 20 visual signs that make a design look AI-made and 11 button
+behaviours that make an app feel well made.
+
+1. Start from the client's real brand, content, photos and users. Let those
+   decide layout, type and colour. The list of signs is a check, not a
+   starting point.
+2. Avoid clusters of the 20 signs. One can suit a brand; several together look
+   generic. If the client's brand or design system uses one, follow the client.
+3. Never show made-up stats. That one is a false claim, not a matter of taste.
+4. Pick buttons that fit the action, not all eleven. Follow the rules under
+   Part 2 of `references/design.md`: confirm only after the server does, give
+   alternatives to hold and slide, respect reduced motion, work by keyboard
+   and screen reader.
+5. Before finishing, scan the page against both lists and Mode 3.
+
+Security, costs and legal checks belong to the `app-launch-guard` skill, not
+this one.
 
 ## Quick list (full detail in references/patterns.md)
 
